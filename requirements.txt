@@ -1,0 +1,14 @@
+fastapi
+numpy
+pandas
+prometheus_client
+prometheus-fastapi-instrumentator
+pytest
+pyyaml
+requests
+ruamel.yaml
+scikit-learn
+sqlalchemy
+uvicorn
+aiofiles
+httpx
